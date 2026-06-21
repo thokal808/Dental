@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreemant Multi-Speciality Dental Care Centre | Chikhali, Pune</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts: Inter or Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #0B1B35; background-color: #FFFFFF; }
+        .bg-brand-blue { background-color: #0F5FFF; }
+        .text-brand-blue { color: #0F5FFF; }
+        .bg-soft-blue { background-color: #EAF3FF; }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+
+    <!-- STICKY NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-blue-100 shadow-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="text-xl font-bold tracking-tight text-brand-blue">SHREEMANT</span>
+                <span class="text-xs uppercase tracking-widest font-semibold opacity-70">Dental Care Centre</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="#about" class="hover:text-brand-blue transition">About</a>
+                <a href="#services" class="hover:text-brand-blue transition">Services</a>
+                <a href="#why-choose-us" class="hover:text-brand-blue transition">Why Us</a>
+                <a href="#timings" class="hover:text-brand-blue transition">Timings</a>
+            </div>
+            <div>
+                <a href="#appointment" class="bg-brand-blue text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:shadow-lg hover:shadow-blue-500/30 transition duration-300">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-b from-[#EAF3FF] to-white pt-12 pb-24 px-4 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 max-w-xl">
+                <div class="inline-flex items-center space-x-2 bg-white px-3 py-1.5 rounded-full border border-blue-100 shadow-2xs">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span class="text-xs font-semibold text-slate-600">Now Accepting New Patients in Pune</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
+                    Advanced Dental Care With A <span class="text-brand-blue">Gentle Touch</span>
+                </h1>
+                <p class="text-lg text-slate-600 font-normal">
+                    Providing modern, comfortable, and affordable dental treatments for families in Chikhali, Pune.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#appointment" class="bg-brand-blue text-white px-8 py-3.5 rounded-xl font-medium text-center hover:bg-blue-700 transition duration-300">Book Appointment</a>
+                    <a href="tel:+917303066808" class="bg-white border border-slate-200 text-slate-800 px-8 py-3.5 rounded-xl font-medium text-center hover:bg-slate-50 transition duration-300">Call Now</a>
+                </div>
+            </div>
+            
+            <!-- Hero Graphic & Floating Stats Cards -->
+            <div class="relative flex justify-center">
+                <div class="w-full max-w-md h-96 bg-gradient-to-tr from-blue-200 to-indigo-100 rounded-3xl shadow-inner relative overflow-hidden flex items-center justify-center">
+                    <span class="text-slate-400 font-medium text-sm">[ Clinic & Smiling Patient Visual ]</span>
+                </div>
+                <!-- Card 1 -->
+                <div class="absolute -top-4 -left-4 glassmorphism p-4 rounded-2xl shadow-md border border-white/60 flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-amber-100 flex items-center justify-center text-amber-500 font-bold">⭐</div>
+                    <div><h4 class="font-bold text-sm">5.0 Rating</h4><p class="text-xs text-slate-500">Google Reviews</p></div>
+                </div>
+                <!-- Card 2 -->
+                <div class="absolute bottom-6 -right-4 glassmorphism p-4 rounded-2xl shadow-md border border-white/60 flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center text-brand-blue font-bold">😊</div>
+                    <div><h4 class="font-bold text-sm">500+ Happy Patients</h4><p class="text-xs text-slate-500">Trusted Care</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 px-4 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="h-80 bg-slate-100 rounded-2xl flex items-center justify-center text-slate-400 border border-slate-200">
+                <span>[ Clinic Exterior / Interior Image ]</span>
+            </div>
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold tracking-tight">About Our Clinic</h2>
+                <p class="text-slate-600 leading-relaxed">
+                    Shreemant Multi-Speciality Dental Care Centre is a trusted dental clinic in Chikhali, Pune, dedicated to providing high-quality dental care for patients of all ages. Our experienced team focuses on patient comfort, advanced technology, and personalized treatment solutions.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-4">
+                    <div class="flex items-center space-x-2"><span class="text-brand-blue font-bold">✓</span> <span class="font-medium text-sm">Experienced Doctors</span></div>
+                    <div class="flex items-center space-x-2"><span class="text-brand-blue font-bold">✓</span> <span class="font-medium text-sm">Modern Equipment</span></div>
+                    <div class="flex items-center space-x-2"><span class="text-brand-blue font-bold">✓</span> <span class="font-medium text-sm">Hygienic Environment</span></div>
+                    <div class="flex items-center space-x-2"><span class="text-brand-blue font-bold">✓</span> <span class="font-medium text-sm">Affordable Care</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24 bg-gradient-to-b from-white to-[#EAF3FF] px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight mb-4">Our Specialities</h2>
+                <p class="text-slate-600">Comprehensive, high-end dental solutions designed to protect and perfect your smile.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service Card Template Loop -->
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-blue-50/50 hover:-translate-y-1 hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center font-bold mb-4">🦷</div>
+                    <h3 class="font-semibold text-lg mb-2">Root Canal Treatment</h3>
+                    <p class="text-slate-500 text-sm">Pain-free, protective root treatments utilizing modern rotary technology.</p>
+                </div>
+                <!-- Add alternative cards identically following structure above for Braces, Implants, Whitening etc. -->
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-blue-50/50 hover:-translate-y-1 hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center font-bold mb-4">✨</div>
+                    <h3 class="font-semibold text-lg mb-2">Dental Implants</h3>
+                    <p class="text-slate-500 text-sm">Permanent, natural-looking tooth replacements with premium biocompatible materials.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-blue-50/50 hover:-translate-y-1 hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center font-bold mb-4">💎</div>
+                    <h3 class="font-semibold text-lg mb-2">Smile Designing</h3>
+                    <p class="text-slate-500 text-sm">Customized cosmetic enhancements mapped to your exact facial symmetry.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-xs border border-blue-50/50 hover:-translate-y-1 hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center font-bold mb-4">🛡️</div>
+                    <h3 class="font-semibold text-lg mb-2">Braces & Aligners</h3>
+                    <p class="text-slate-500 text-sm">Advanced orthodontic alignment tracking via virtually invisible clear trays.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMINGS & APPOINTMENT BOOKING SECTION -->
+    <section id="timings" class="py-24 px-4 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Timings Card Info -->
+            <div class="lg:col-span-5 bg-[#0B1B35] text-white p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <h3 class="text-2xl font-bold tracking-tight mb-2">Clinic Hours</h3>
+                    <p class="text-slate-400 text-sm mb-8">Plan your visit around our regular multi-speciality operating slots.</p>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="font-medium text-slate-300">Monday - Saturday</span>
+                            <div class="text-right">
+                                <p class="text-sm font-semibold">10:30 AM – 2:00 PM</p>
+                                <p class="text-sm font-semibold text-brand-blue">5:00 PM – 9:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center pt-2">
+                            <span class="font-medium text-slate-400">Sunday</span>
+                            <span class="text-sm font-semibold text-rose-400 uppercase tracking-wider bg-rose-500/10 px-3 py-1 rounded-full">Closed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8 pt-6 border-t border-white/10 text-xs text-slate-400">
+                    📍 Located near Swaraj Capital, Chikhali, Pune.
+                </div>
+            </div>
+
+            <!-- Booking Form -->
+            <div id="appointment" class="lg:col-span-7 bg-white border border-slate-100 shadow-xl p-8 rounded-3xl">
+                <h3 class="text-2xl font-bold tracking-tight mb-2">Book Your Appointment Today</h3>
+                <p class="text-slate-500 text-sm mb-6">Fill in your details — clicking the button will open WhatsApp with your info pre-filled, and our team will confirm your slot shortly.</p>
+                <div class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">Full Name</label>
+                            <input id="appt-name" type="text" placeholder="John Doe" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-blue transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">Phone Number</label>
+                            <input id="appt-phone" type="tel" placeholder="+91 98765 43210" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-blue transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">Preferred Date</label>
+                        <input id="appt-date" type="date" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-blue transition bg-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">Required Service</label>
+                        <select id="appt-service" class="w-full px-4 py-3 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-blue transition bg-white">
+                            <option value="">-- Select a Service --</option>
+                            <option>Root Canal Treatment</option>
+                            <option>Dental Implants</option>
+                            <option>Smile Designing</option>
+                            <option>Braces & Aligners</option>
+                            <option>Teeth Whitening</option>
+                            <option>Tooth Extraction</option>
+                            <option>General Checkup</option>
+                        </select>
+                    </div>
+                    <!-- Error message -->
+                    <p id="appt-error" class="text-rose-500 text-xs font-medium hidden">⚠️ Please fill in all fields before submitting.</p>
+                    <!-- WhatsApp Submit Button -->
+                    <button onclick="sendToWhatsApp()" class="w-full mt-2 bg-emerald-500 text-white font-semibold py-3.5 rounded-xl hover:bg-emerald-600 active:scale-95 transition duration-200 shadow-md shadow-emerald-500/20 flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.449 5.412 1.451 5.428 0 9.845-4.414 9.848-9.842.002-2.63-1.023-5.101-2.884-6.964C17.16 1.936 14.685 1.1 12.004 1.1 6.574 1.1 2.158 5.515 2.156 10.944c-.001 1.917.501 3.791 1.455 5.404L2.64 21.18l4.007-1.026z"/></svg>
+                        Book via WhatsApp
+                    </button>
+                    <p class="text-center text-xs text-slate-400">You'll be redirected to WhatsApp with your details pre-filled.</p>
+                </div>
+            </div>
+
+            <script>
+                function sendToWhatsApp() {
+                    const name    = document.getElementById('appt-name').value.trim();
+                    const phone   = document.getElementById('appt-phone').value.trim();
+                    const service = document.getElementById('appt-service').value.trim();
+                    const date    = document.getElementById('appt-date').value.trim();
+                    const errorEl = document.getElementById('appt-error');
+
+                    if (!name || !phone || !service || !date) {
+                        errorEl.classList.remove('hidden');
+                        return;
+                    }
+                    errorEl.classList.add('hidden');
+
+                    // ✅ REPLACE with your actual WhatsApp number (91 + 10 digits, no spaces or dashes)
+                    const clinicNumber = '917303066808';
+
+                    const formattedDate = new Date(date).toLocaleDateString('en-IN', {
+                        weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+                    });
+
+                    const message =
+`Hello Shreemant Dental 👋
+
+I'd like to book an appointment. Here are my details:
+
+👤 *Name:* ${name}
+📱 *Phone:* ${phone}
+🦷 *Service:* ${service}
+📅 *Preferred Date:* ${formattedDate}
+
+Please confirm my slot. Thank you!`;
+
+                    const encodedMsg = encodeURIComponent(message);
+                    window.open(`https://wa.me/${clinicNumber}?text=${encodedMsg}`, '_blank');
+                }
+            </script>
+        </div>
+    </section>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/917303066808" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 bg-emerald-500 text-white p-4 rounded-full shadow-xl hover:bg-emerald-600 transition transform hover:scale-105 z-50 flex items-center justify-center">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.449 5.412 1.451 5.428 0 9.845-4.414 9.848-9.842.002-2.63-1.023-5.101-2.884-6.964C17.16 1.936 14.685 1.1 12.004 1.1 6.574 1.1 2.158 5.515 2.156 10.944c-.001 1.917.501 3.791 1.455 5.404L2.64 21.18l4.007-1.026z"/>
+        </svg>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-50 border-t border-slate-200 py-12 px-4">
+        <div class="max-w-7xl mx-auto text-center space-y-4">
+            <p class="font-semibold text-brand-blue">Shreemant Multi-Speciality Dental Care Centre</p>
+            <p class="text-xs text-slate-500">© 2026 All Rights Reserved. Near Swaraj Capital, Chikhali, Pune.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
